@@ -6,7 +6,9 @@
 
 **[최신 버전 내려받기](https://github.com/roypark0520/Narani/releases/latest)** · macOS 14 이상
 
-[![30초 소개 영상 보기](narani-intro.jpg)](narani-intro.mp4)
+![30초로 보는 Narani](narani-intro.gif)
+
+[소리가 있는 영상 내려받기](https://github.com/roypark0520/Narani/raw/main/narani-intro.mp4)
 
 ## 기능
 
