@@ -14,8 +14,12 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 
 ### Two panes
 - Open two folders side by side in one window, or switch to a single wide view.
-- Keep several tabs open in each pane.
+- Right-click a folder and choose Open in Split View to see it in the other pane.
+- Keep several tabs open in each pane, and drag them into any order or across to the other pane.
+- Right-click a tab to give it a soft color. Your tabs and their colors come back the next time you open Narani.
 - Press `Tab` to jump to the other pane.
+- Drag a folder or file to the sidebar, or right-click it, to add it to Favorites.
+- Eject external disks and disk images with the button beside them in the sidebar.
 
 ### Getting around
 - Open favorite folders, disks and Finder tags from the sidebar.
@@ -40,6 +44,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 ### Your way
 - Choose macOS-style or Windows-style shortcuts.
 - Turn on `⌥E` in Settings > Shortcuts to open Narani from any app. Turn on Start at Login too, and it is always ready.
+- Press `⌘+` or `⌘-` to make the sidebar, tabs and file list larger or smaller.
 - Use light or dark mode.
 - Available in English, Korean, Japanese, Simplified Chinese, Spanish and French.
 - Update to new versions from inside the app.
@@ -62,12 +67,15 @@ These are the same in both styles.
 | Quick Look | `Space` |
 | Switch pane | `Tab` |
 | Split view | `⇧⌘D` |
-| New tab / Close tab | `⌘T` / `⌘W` |
+| New tab / Close tab | `⌘T` / `⌘W` or `⌃T` / `⌃W` |
+| Reopen closed tab | `⇧⌘T` or `⌃⇧T` |
+| Next tab / Previous tab | `⌃Tab` / `⌃⇧Tab` |
 | New folder | `⇧⌘N` |
 | Add to shelf / Show shelf | `⌘B` / `⌃⌘B` |
 | Enter a path | `⌘L` |
 | Back / Forward / Parent folder | `⌘[` / `⌘]` / `⌘↑` |
 | Show hidden files | `⇧⌘.` |
+| Zoom in / Zoom out / Actual size | `⌘+` / `⌘-` / `⌘0` |
 
 ## Install
 
