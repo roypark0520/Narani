@@ -25,6 +25,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 - Open favorite folders, disks and Finder tags from the sidebar.
 - Paste a path into the address bar to go there. If it points to a file, Narani opens its folder and selects it.
 - Find files by name in the current folder, and sort by name, date, size or kind.
+- Swipe left or right with two fingers on the trackpad to go back or forward in the pane under the pointer. This follows "Swipe between pages" in System Settings.
 - Press `Space` to preview a file without opening it.
 
 ### Copying and moving
