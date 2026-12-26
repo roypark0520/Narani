@@ -24,8 +24,9 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 ### Getting around
 - Open favorite folders, disks and Finder tags from the sidebar.
 - Paste a path into the address bar to go there. If it points to a file, Narani opens its folder and selects it.
-- Find files by name in the current folder, and sort by name, date, size or kind.
+- Find files by name in the current folder and its subfolders, or in the folder alone, and sort by name, date, size or kind.
 - Swipe left or right with two fingers on the trackpad to go back or forward in the pane under the pointer. This follows "Swipe between pages" in System Settings.
+- Each pane shows its path at the top, with back and forward buttons. A mouse's back and forward buttons work on the pane under the pointer.
 - Press `Space` to preview a file without opening it.
 
 ### Copying and moving
@@ -41,6 +42,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 - Create folders and new text, Markdown or code files right where you are.
 - Rename files, add Finder tags, and share with AirDrop and more.
 - Deleted files go to the Trash.
+- Press `⌘Z` to undo moves and renames, and `⇧⌘Z` to redo them. Copying, trashing, creating or tagging starts the history over.
 
 ### Your way
 - Choose macOS-style or Windows-style shortcuts.
@@ -72,8 +74,11 @@ These are the same in both styles.
 | Reopen closed tab | `⇧⌘T` or `⌃⇧T` |
 | Next tab / Previous tab | `⌃Tab` / `⌃⇧Tab` |
 | New folder | `⇧⌘N` |
+| Undo / Redo a move or rename | `⌘Z` / `⇧⌘Z` |
 | Add to shelf / Show shelf | `⌘B` / `⌃⌘B` |
 | Enter a path | `⌘L` |
+| Search | `⌘F` or `⌘K` |
+| Show a search result in its folder | `⌘R` |
 | Back / Forward / Parent folder | `⌘[` / `⌘]` / `⌘↑` |
 | Show hidden files | `⇧⌘.` |
 | Zoom in / Zoom out / Actual size | `⌘+` / `⌘-` / `⌘0` |
