@@ -51,7 +51,8 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 
 ### Your way
 - Choose macOS-style or Windows-style shortcuts.
-- Turn on `⌥E` in Settings > Shortcuts to open Narani from any app. Turn on Start at Login too, and it is always ready.
+- Turn on `⌥E` in Settings > Shortcuts to open Narani from any app.
+- In Settings > General, turn on Show in Menu Bar to open Narani or a saved set from the menu bar. Start at Login is in the same section.
 - Press `⌘+` or `⌘-` to make the sidebar, tabs and file list larger or smaller.
 - Drag the window by its title bar, search field or empty space in the tab and path bars. Use the empty title bar for edge tiling or moving the window to another Space.
 - Use light or dark mode.
