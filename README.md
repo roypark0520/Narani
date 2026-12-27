@@ -41,6 +41,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 ### Organizing
 - Create folders and new text, Markdown or code files right where you are.
 - Rename files, add Finder tags, and share with AirDrop and more.
+- Select two or more items and choose Rename to preview numbering, text replacement or text added before or after names. A batch cannot reuse a name another selected item already has. Undo and redo apply to the whole batch on supported disks.
 - Deleted files go to the Trash.
 - Press `⌘Z` to undo moves and renames, and `⇧⌘Z` to redo them. Copying, trashing, creating or tagging starts the history over.
 
@@ -48,6 +49,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 - Choose macOS-style or Windows-style shortcuts.
 - Turn on `⌥E` in Settings > Shortcuts to open Narani from any app. Turn on Start at Login too, and it is always ready.
 - Press `⌘+` or `⌘-` to make the sidebar, tabs and file list larger or smaller.
+- Drag the window by its title bar, search field or empty space in the tab and path bars. Use the empty title bar for edge tiling or moving the window to another Space.
 - Use light or dark mode.
 - Available in English, Korean, Japanese, Simplified Chinese, Spanish and French.
 - Update to new versions from inside the app.
