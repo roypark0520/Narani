@@ -1,4 +1,4 @@
-# Narani
+# Narani (나란히)
 
 **English** | [한국어](README.ko.md)
 
