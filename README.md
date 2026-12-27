@@ -17,6 +17,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 - Right-click a folder and choose Open in Split View to see it in the other pane.
 - Keep several tabs open in each pane, and drag them into any order or across to the other pane.
 - Right-click a tab to give it a soft color. Your tabs and their colors come back the next time you open Narani.
+- Use Save Open Folders… in the sidebar to name and reopen sets of folders and tabs. Return to Previous Tabs takes you back to the tabs you had before, until you quit.
 - Press `Tab` to jump to the other pane.
 - Drag a folder or file to the sidebar, or right-click it, to add it to Favorites.
 - Eject external disks and disk images with the button beside them in the sidebar.
@@ -28,11 +29,14 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 - Swipe left or right with two fingers on the trackpad to go back or forward in the pane under the pointer. This follows "Swipe between pages" in System Settings.
 - Each pane shows its path at the top, with back and forward buttons. A mouse's back and forward buttons work on the pane under the pointer.
 - Press `Space` to preview a file without opening it.
+- Choose Open in Terminal from a folder’s right-click menu, or right-click empty space to open the current folder.
 
 ### Copying and moving
 - Drag files into a folder or the other pane. As in Finder, files move within a disk and copy to a different one. Hold `Option` to always copy.
 - See the progress and time left, and pause or cancel at any point.
 - When a file with the same name exists, choose to overwrite, skip or keep both.
+- Right-click selected items to copy or move them to the other pane. If a different item takes the place of one waiting to be moved, Narani leaves it there and reports it. Some disks, such as ExFAT or FAT drives, can't be checked this way.
+- Open Transfers to see recent results, reasons for skips and failures, and Show Files for items that arrived.
 - Transfers continue after you close the window, and Narani asks before quitting in the middle of one.
 
 ### Drop shelf
