@@ -6,7 +6,7 @@ A Mac file manager that puts two folders side by side, so moving files is easy.
 
 **[Download the latest version](https://github.com/roypark0520/Narani/releases/latest)** · macOS 14 or later
 
-![A 30-second tour of Narani](narani-intro.gif)
+![A 35-second tour of Narani](narani-intro.gif)
 
 [Download the video with sound](https://github.com/roypark0520/Narani/raw/main/narani-intro.mp4)
 
